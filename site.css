@@ -349,6 +349,8 @@ body.portfolio-source {
 .site-main .about-layout > .about-copy { flex: 1 1 60%; }
 .site-main .about-layout > .about-portrait { flex: 1 1 30%; }
 .site-main .about-portrait img { display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain; object-position: center; }
+.site-main .about-points { margin: 0; padding-left: 1.25em; }
+.site-main .about-points li { margin-bottom: .75em; padding-left: .25em; }
 .site-main .column-list > .column:empty { display: none; }
 .site-main .collection-content { margin: 0 0 52px; scroll-margin-top: 32px; }
 .site-main .collection-title { display: block; margin: 0 0 18px; color: var(--muted) !important; }
