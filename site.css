@@ -87,7 +87,7 @@ body.portfolio-source {
 }
 .nav-index { color: #777d73; font: 400 .7rem/1 "DM Mono", monospace; }
 .sidebar-footer {
-  margin-top: auto;
+  margin-top: 0;
   padding: 18px 10px 0;
   border-top: 1px solid var(--line);
   color: #858a82;
@@ -95,6 +95,7 @@ body.portfolio-source {
   letter-spacing: .03em;
 }
 .sidebar-footer a { color: var(--accent) !important; }
+.sidebar-resume-button { width: 100%; margin-top: auto; }
 
 .site-topbar {
   display: none;
@@ -149,7 +150,7 @@ body.portfolio-source {
 }
 .site-main > .page { width: 100%; max-width: 1160px; margin: 0 auto !important; }
 .homepage-main > .page { max-width: none; }
-.homepage-main .page-body > * { max-width: 1160px; margin-right: auto; margin-left: auto; }
+.homepage-main .page-body > * { max-width: none; margin-right: 0; margin-left: 0; }
 .site-main .page-body { display: block; }
 .sr-only {
   position: absolute !important;
@@ -344,6 +345,10 @@ body.portfolio-source {
 }
 .site-main .column-list { display: flex; flex-wrap: wrap; gap: clamp(28px, 4vw, 56px); margin: 0 0 56px; }
 .site-main .column-list > .column { flex: 1 1 300px; width: auto !important; min-width: 0; overflow: visible; }
+.site-main .about-layout { align-items: center; gap: clamp(28px, 5vw, 72px); }
+.site-main .about-layout > .about-copy { flex: 1 1 60%; }
+.site-main .about-layout > .about-portrait { flex: 1 1 30%; }
+.site-main .about-portrait img { display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain; object-position: center; }
 .site-main .column-list > .column:empty { display: none; }
 .site-main .collection-content { margin: 0 0 52px; scroll-margin-top: 32px; }
 .site-main .collection-title { display: block; margin: 0 0 18px; color: var(--muted) !important; }
@@ -419,6 +424,7 @@ body.portfolio-source {
   .brand-mark { width: 27px; height: 27px; }
   .sidebar-caption { display: block; }
   .sidebar-footer { display: block; }
+  .sidebar-resume-button { display: none; }
   .sidebar-nav { display: grid; gap: 4px; overflow: visible; }
   .sidebar-nav a { flex: initial; min-height: 42px; gap: 12px; padding: 9px 10px; border: 0; border-left: 2px solid transparent; font-size: .82rem; white-space: normal; }
   .sidebar-nav a:hover, .sidebar-nav a:focus-visible { border-bottom-color: transparent; border-left-color: var(--accent); }
@@ -480,6 +486,7 @@ body.portfolio-source {
   .carousel-count { top: 18px; right: 18px; }
   .site-main .column-list { display: block; }
   .site-main .column-list > .column { margin-bottom: 36px; }
+  .site-main .about-layout > .about-portrait { max-width: 420px; }
   .site-main table, .site-main tbody, .site-main tr, .site-main td { display: block; width: 100%; }
   .site-main thead { display: none; }
   .site-main tr { padding: 12px 0; border-bottom: 1px solid var(--line); }
