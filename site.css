@@ -328,6 +328,15 @@ body.portfolio-source {
 }
 .site-main h3 { font-size: 1.25rem !important; }
 .site-main h4 { font-size: .82rem !important; letter-spacing: .11em !important; text-transform: uppercase; }
+.site-main .collection-title, .site-main #talks {
+  margin: 0 0 24px !important;
+  padding: 0;
+  border: 0;
+  font-size: clamp(1.8rem, 3.8vw, 3.2rem) !important;
+  line-height: 1.08 !important;
+  letter-spacing: -.045em !important;
+  text-transform: none;
+}
 .site-main p, .site-main li { color: #c4c8c0; }
 .site-main a { color: var(--accent) !important; text-decoration-thickness: 1px !important; text-underline-offset: 4px; }
 .site-main a:hover { color: #edffae !important; }
@@ -354,6 +363,22 @@ body.portfolio-source {
 .site-main .column-list > .column:empty { display: none; }
 .site-main .collection-content { margin: 0 0 52px; scroll-margin-top: 32px; }
 .site-main .collection-title { display: block; margin: 0 0 18px; color: var(--muted) !important; }
+.site-main #about,
+.site-main #selected-work,
+.site-main #studios,
+.site-main #teaching,
+.site-main #personal-projects,
+.site-main #talks { color: #fff !important; }
+.selected-work-collection .selected-project-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.selected-work-collection .project-capsule { position: relative; display: flex; aspect-ratio: 16 / 9; align-items: flex-end; overflow: hidden; background: #111; color: var(--ink) !important; text-decoration: none !important; }
+.selected-work-collection .project-capsule::after { position: absolute; inset: 35% 0 0; background: linear-gradient(transparent, rgb(0 0 0 / 88%)); content: ""; }
+.selected-work-collection .project-capsule img { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 0; object-fit: cover; transition: transform .25s ease; }
+.selected-work-collection .project-capsule > span { position: relative; z-index: 1; padding: 14px 16px; color: var(--ink); font-size: clamp(.85rem, 1.15vw, 1.1rem); font-weight: 750; line-height: 1.25; text-shadow: 0 1px 4px #000; }
+.selected-work-collection a.project-capsule:hover img, .selected-work-collection a.project-capsule:focus-visible img { transform: scale(1.04); }
+.selected-work-collection .project-capsule:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.selected-work-collection .project-capsule-placeholder { align-items: center; justify-content: center; background: #000; }
+.selected-work-collection .project-capsule-placeholder::after { display: none; }
+.selected-work-collection .project-capsule-placeholder > span { font-size: clamp(1.2rem, 2vw, 2rem); letter-spacing: .08em; }
 .site-main .collection-content-wrapper {
   overflow-x: auto;
   border: 1px solid var(--line) !important;
@@ -405,6 +430,7 @@ body.portfolio-source {
 @media (max-width: 900px) {
   :root { --sidebar-width: 206px; }
   .site-main { --content-gutter: 34px; padding: 48px var(--content-gutter); }
+  .selected-work-collection .selected-project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 680px) {
   .site-sidebar {
@@ -490,6 +516,7 @@ body.portfolio-source {
   .site-main .column-list > .column { margin-bottom: 36px; }
   .site-main .about-layout > .about-portrait { max-width: 420px; aspect-ratio: 1; }
   .site-main .about-portrait img { position: static; height: auto; }
+  .selected-work-collection .selected-project-grid { gap: 12px; }
   .site-main table, .site-main tbody, .site-main tr, .site-main td { display: block; width: 100%; }
   .site-main thead { display: none; }
   .site-main tr { padding: 12px 0; border-bottom: 1px solid var(--line); }
