@@ -745,3 +745,81 @@ body.portfolio-source *:not(.icon):not([data-emoji]) {
 .site-main .source a { color: #d8efff !important; }
 .nav-backdrop { background: rgb(2 9 16 / 72%); }
 ::selection { background: #2876a8; color: #fff; }
+
+.portfolio-selectors {
+  display: grid;
+  gap: 18px;
+  margin: clamp(48px, 8vw, 104px) 0;
+}
+.portfolio-selector {
+  position: relative;
+  display: flex;
+  min-height: clamp(210px, 25vw, 280px);
+  align-items: flex-end;
+  overflow: hidden;
+  isolation: isolate;
+  padding: clamp(24px, 4vw, 48px);
+  border-radius: 8px;
+  background: #10243a;
+  color: #f2f7fc !important;
+  text-decoration: none !important;
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+.portfolio-selector::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(90deg, rgb(7 17 29 / 88%) 0%, rgb(8 20 34 / 62%) 48%, rgb(8 20 34 / 14%) 100%), linear-gradient(0deg, rgb(7 17 29 / 45%), transparent 68%);
+  content: "";
+}
+.portfolio-selector-art {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-height: none !important;
+  border-radius: 0 !important;
+  object-fit: cover;
+  object-position: center 42%;
+  transition: transform .6s ease;
+}
+.portfolio-selector-copy { display: grid; max-width: 780px; gap: 8px; }
+.portfolio-selector-kicker {
+  color: #9fd7f4;
+  font: 600 .68rem/1.4 "DM Mono", Consolas, monospace;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+.portfolio-selector-title {
+  color: #fff;
+  font-size: clamp(1.8rem, 4vw, 3.4rem);
+  font-weight: 800;
+  letter-spacing: -.06em;
+  line-height: 1;
+  text-wrap: balance;
+}
+.portfolio-selector-description { max-width: 650px; color: #e0ebf5; font-size: clamp(.92rem, 1.25vw, 1.08rem); line-height: 1.55; }
+.portfolio-selector-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 6px;
+  color: #9fd7f4;
+  font-size: .75rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.portfolio-selector:hover, .portfolio-selector:focus-visible {
+  box-shadow: 0 14px 38px rgb(0 0 0 / 30%);
+  transform: translateY(-2px);
+}
+.portfolio-selector:hover .portfolio-selector-art, .portfolio-selector:focus-visible .portfolio-selector-art { transform: scale(1.035); }
+.portfolio-selector:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+@media (max-width: 680px) {
+  .portfolio-selector { min-height: 205px; padding: 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-selector, .portfolio-selector-art { transition-duration: .01ms !important; }
+}
