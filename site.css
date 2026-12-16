@@ -345,10 +345,10 @@ body.portfolio-source {
 }
 .site-main .column-list { display: flex; flex-wrap: wrap; gap: clamp(28px, 4vw, 56px); margin: 0 0 56px; }
 .site-main .column-list > .column { flex: 1 1 300px; width: auto !important; min-width: 0; overflow: visible; }
-.site-main .about-layout { align-items: center; gap: clamp(28px, 5vw, 72px); }
+.site-main .about-layout { align-items: stretch; gap: clamp(28px, 5vw, 72px); }
 .site-main .about-layout > .about-copy { flex: 1 1 60%; }
-.site-main .about-layout > .about-portrait { flex: 1 1 30%; }
-.site-main .about-portrait img { display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain; object-position: center; }
+.site-main .about-layout > .about-portrait { position: relative; flex: 1 1 30%; }
+.site-main .about-portrait img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; max-height: none; object-fit: contain; object-position: center; }
 .site-main .about-points { margin: 0; padding-left: 1.25em; }
 .site-main .about-points li { margin-bottom: .75em; padding-left: .25em; }
 .site-main .column-list > .column:empty { display: none; }
@@ -488,7 +488,8 @@ body.portfolio-source {
   .carousel-count { top: 18px; right: 18px; }
   .site-main .column-list { display: block; }
   .site-main .column-list > .column { margin-bottom: 36px; }
-  .site-main .about-layout > .about-portrait { max-width: 420px; }
+  .site-main .about-layout > .about-portrait { max-width: 420px; aspect-ratio: 1; }
+  .site-main .about-portrait img { position: static; height: auto; }
   .site-main table, .site-main tbody, .site-main tr, .site-main td { display: block; width: 100%; }
   .site-main thead { display: none; }
   .site-main tr { padding: 12px 0; border-bottom: 1px solid var(--line); }
