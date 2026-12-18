@@ -741,6 +741,14 @@ body.portfolio-source *:not(.icon):not([data-emoji]) {
 .selected-work-collection .experience-capsule { border: 0; background: transparent; }
 .selected-work-collection .experience-capsule img { border-radius: 6px; }
 .site-main mark { color: #8ed5fb !important; }
+.site-main hr.paws-challenge-divider {
+  display: block;
+  margin: 32px 0;
+  height: 0;
+  border: 0 !important;
+  border-top: 1px solid #66c0f4 !important;
+  opacity: 0.5;
+}
 .site-main .source { border: 0; border-radius: 8px; background: #142a40; }
 .site-main .source a { color: #d8efff !important; }
 .nav-backdrop { background: rgb(2 9 16 / 72%); }

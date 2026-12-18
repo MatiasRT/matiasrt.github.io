@@ -22,31 +22,44 @@
 
           <section>
             <h3>Challenge 1: From singleplayer to multiplayer co-op</h3>
-            <p><strong>Context:</strong> TMNT: Mutant Madness was a live-service free-to-play game operating under a licensed IP, requiring continuous content updates, balance adjustments, and store management while aligning with external stakeholders and brand constraints.</p>
-            <p><strong>Challenge:</strong> Design and operate LiveOps systems that maintained player engagement, monetization balance, and brand consistency throughout the game's lifecycle.</p>
-            <p><strong>Approach:</strong> I led the design and execution of LiveOps on Dedalord's side, managing recurring events, store rotations, and content updates. This involved configuring and balancing live content through data-driven pipelines, ensuring updates could be deployed safely and iterated on without disrupting the live environment.</p>
+            <p><strong>Context:</strong> P.A.W.S. was created from a prototype featuring only a singleplayer gameplay.</p>
+            <p><strong>Challenge:</strong> Make the game not only for singleplayer, but up to 4 playes coop. The biggest problem was "what would four players do inside this level? we need them to be busy, not stationary".</p>
+            <p><strong>Approach:</strong> To make the players busy inside the gameplay I created various new systems. Some are to interact the tower defense grid (the recharger of turrets, the slignshot) and others are events
+              that triggers mid gameplay inside the workshop (fix the machines, recharge the recharger, etc), the area where the players create the turrets. All of these systems need either resources or an interaction to keep working.</p>
           </section>
 
+          <hr class="paws-challenge-divider"/>
+
           <section>
-            <h3>Challenge 2: Combining two genres</h3>
-            <p><strong>Context:</strong> Character creation required coordination between design and animation teams, with clear separation of responsibilities across disciplines.</p>
-            <p><strong>Challenge:</strong> Ensure character mechanics, balance, and gameplay identity remained coherent throughout the animation and implementation pipeline.</p>
-            <p><strong>Approach:</strong> I designed and balanced characters from a gameplay and economy perspective, defining their mechanical roles and progression impact. Animation teams implemented visual execution based on these definitions, ensuring alignment between gameplay intent and final in-game behavior.</p>
+            <h3>Challenge 2: Combining two defined genres</h3>
+            <p><strong>Context:</strong> The game is a combination of two genres, the cooking simulation and tower defense.</p>
+            <p><strong>Challenge:</strong> How do we merge the two and make an interesting and fun gameplay, and not a Plants vs Zombies with extra steps?</p>
+            <p><strong>Approach:</strong> We decided to go for a overcooked-like view and merge the "kitchen" and the "grid" together. Thinking about it was very hard, but in practice it was quick. The hard thing 
+              was defining which systems each zone have. I selected precise pacings for each zone (with actions to do), so it doesn't feel like you are playing two diferent games, but a whole experience.
+            I also worked on the complexity of each side with the systems at work, because the attention would be divided in most of the gameplay.</p>
           </section>
+
+          <hr class="paws-challenge-divider"/>
 
           <section>
             <h3>Challenge 3: Level design</h3>
-            <p><strong>Context:</strong> Character creation required coordination between design and animation teams, with clear separation of responsibilities across disciplines.</p>
-            <p><strong>Challenge:</strong> Ensure character mechanics, balance, and gameplay identity remained coherent throughout the animation and implementation pipeline.</p>
-            <p><strong>Approach:</strong> I designed and balanced characters from a gameplay and economy perspective, defining their mechanical roles and progression impact. Animation teams implemented visual execution based on these definitions, ensuring alignment between gameplay intent and final in-game behavior.</p>
+            <p><strong>Context:</strong> Like for most games, we need many combinations of levels in the game.</p>
+            <p><strong>Challenge:</strong> How do we evolve from the "left defense, right attack" concept of tower defense?</p>
+            <p><strong>Approach:</strong> I am currently working on new levels with unique layout that hold more that one grid at a time. We can do this thanks to the code architecture created by the programming team.</p>
+            with this, the combinations are endless, and we even have the posibility of creating grids mid-gameplay like events to spice things up.
           </section>
+
+          <hr class="paws-challenge-divider"/>
 
           <section>
             <h3>Challenge 4: Balance</h3>
-            <p><strong>Context:</strong> Character creation required coordination between design and animation teams, with clear separation of responsibilities across disciplines.</p>
-            <p><strong>Challenge:</strong> Ensure character mechanics, balance, and gameplay identity remained coherent throughout the animation and implementation pipeline.</p>
-            <p><strong>Approach:</strong> I designed and balanced characters from a gameplay and economy perspective, defining their mechanical roles and progression impact. Animation teams implemented visual execution based on these definitions, ensuring alignment between gameplay intent and final in-game behavior.</p>
+            <p><strong>Context:</strong> As every game, balance is where the fun is found.</p>
+            <p><strong>Challenge:</strong> The thing with our game is that I need to account the gameplay not only for one, but for three other playes.</p>
+            <p><strong>Approach:</strong> Every single system is designed in conjunction to be a cog inside a machine managing all those cogs. Fancy words right? It's a nightmare to balance.
+            The solution is to have a balance made for 2 players and the other for just one. We don't need to create specific balances for three or four players because they tend to balance themselves out with the 
+            roles they take inside the game. The whole process of creating turrets is based on games like Factorio.</p>
           </section>
+
         </div>
       </article>
     </main>
