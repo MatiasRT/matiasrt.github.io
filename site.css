@@ -749,7 +749,8 @@ body.portfolio-source *:not(.icon):not([data-emoji]) {
 .portfolio-selectors {
   display: grid;
   gap: 18px;
-  margin: clamp(44px, 5.5vw, 72px) 0;
+  width: min(100%, 1500px);
+  margin: clamp(44px, 5.5vw, 72px) auto;
 }
 .portfolio-selectors-title { margin: 0 !important; color: #fff !important; }
 .site-main .portfolio-selectors-title { color: #fff !important; }
@@ -761,6 +762,7 @@ body.portfolio-source *:not(.icon):not([data-emoji]) {
   min-height: clamp(210px, 25vw, 280px);
   align-items: flex-end;
   overflow: hidden;
+  overflow: clip;
   isolation: isolate;
   padding: clamp(24px, 4vw, 48px);
   border-radius: 8px;
@@ -771,14 +773,14 @@ body.portfolio-source *:not(.icon):not([data-emoji]) {
 }
 .portfolio-selector::before {
   position: absolute;
-  z-index: -1;
+  z-index: 1;
   inset: 0;
   background: linear-gradient(90deg, rgb(7 17 29 / 88%) 0%, rgb(8 20 34 / 62%) 48%, rgb(8 20 34 / 14%) 100%), linear-gradient(0deg, rgb(7 17 29 / 45%), transparent 68%);
   content: "";
 }
 .portfolio-selector-art {
   position: absolute;
-  z-index: -2;
+  z-index: 0;
   inset: 0;
   width: 100%;
   height: 100%;
@@ -788,7 +790,7 @@ body.portfolio-source *:not(.icon):not([data-emoji]) {
   object-position: center 42%;
   transition: transform .6s ease;
 }
-.portfolio-selector-copy { display: grid; max-width: 780px; gap: 8px; }
+.portfolio-selector-copy { position: relative; z-index: 2; display: grid; max-width: 780px; gap: 8px; }
 .portfolio-selector-kicker {
   color: #9fd7f4;
   font: 600 .68rem/1.4 "DM Mono", Consolas, monospace;
@@ -817,7 +819,6 @@ body.portfolio-source *:not(.icon):not([data-emoji]) {
 }
 .portfolio-selector:hover, .portfolio-selector:focus-visible {
   box-shadow: 0 14px 38px rgb(0 0 0 / 30%);
-  transform: translateY(-2px);
   text-decoration: none !important;
 }
 .portfolio-selector-copy, .portfolio-selector-copy > span:not(.portfolio-selector-cta) { text-decoration: none !important; }
