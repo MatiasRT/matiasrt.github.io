@@ -834,7 +834,16 @@ body.portfolio-source *:not(.icon):not([data-emoji]) {
 .portfolio-selector:hover .portfolio-selector-art, .portfolio-selector:focus-visible .portfolio-selector-art { transform: scale(1.035); }
 .portfolio-selector:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 @media (max-width: 680px) {
-  .portfolio-selector { min-height: 205px; padding: 22px; }
+  .portfolio-selector {
+    height: 205px;
+    min-height: 205px;
+    padding: 22px;
+  }
+  .site-main .portfolio-selector-art {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   .portfolio-selector, .portfolio-selector-art { transition-duration: .01ms !important; }
