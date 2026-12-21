@@ -246,6 +246,7 @@ body.portfolio-reader-open { overflow: hidden; }
   margin: 0 0 clamp(52px, 8vw, 104px) calc(0px - var(--content-gutter)) !important;
   overflow: hidden;
   isolation: isolate;
+  touch-action: pan-y;
   border: 0;
   background: transparent;
 }

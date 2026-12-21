@@ -55,6 +55,25 @@
     });
   });
 
+  let touchStart = null;
+  carousel.addEventListener("pointerdown", (event) => {
+    if (event.pointerType !== "touch" || event.target.closest("button, a")) {
+      touchStart = null;
+      return;
+    }
+    touchStart = { x: event.clientX, y: event.clientY };
+  });
+  carousel.addEventListener("pointerup", (event) => {
+    if (!touchStart || event.pointerType !== "touch") return;
+    const deltaX = event.clientX - touchStart.x;
+    const deltaY = event.clientY - touchStart.y;
+    touchStart = null;
+    if (Math.abs(deltaX) < 48 || Math.abs(deltaX) <= Math.abs(deltaY)) return;
+    showSlide(activeIndex + (deltaX < 0 ? 1 : -1));
+    startTimer();
+  });
+  carousel.addEventListener("pointercancel", () => { touchStart = null; });
+
   carousel.addEventListener("focusin", () => { paused = true; stopTimer(); });
   carousel.addEventListener("focusout", (event) => {
     if (!carousel.contains(event.relatedTarget)) { paused = false; startTimer(); }
