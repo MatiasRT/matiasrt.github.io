@@ -833,6 +833,44 @@ body.portfolio-source *:not(.icon):not([data-emoji]) {
 .portfolio-selector:hover .portfolio-selector-cta, .portfolio-selector:focus-visible .portfolio-selector-cta { text-decoration: underline; text-underline-offset: 4px; }
 .portfolio-selector:hover .portfolio-selector-art, .portfolio-selector:focus-visible .portfolio-selector-art { transform: scale(1.035); }
 .portfolio-selector:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.youtube-gallery { margin: 24px 0; }
+.youtube-gallery-status { color: var(--muted); }
+.youtube-video-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.youtube-video-card { min-width: 0; overflow: hidden; border-radius: 8px; background: #10243a; }
+.youtube-video-play {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  background: #071522;
+  cursor: pointer;
+}
+.youtube-video-play img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .25s ease; }
+.youtube-video-play:hover img, .youtube-video-play:focus-visible img { transform: scale(1.04); }
+.youtube-video-play:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.youtube-video-play-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  width: 48px;
+  height: 34px;
+  place-items: center;
+  border-radius: 9px;
+  background: #e62117;
+  color: #fff;
+  font-size: 15px;
+  transform: translate(-50%, -50%);
+}
+.youtube-video-title { display: block; min-height: 66px; padding: 12px; color: #e4f0fb !important; font-size: .88rem; font-weight: 600; line-height: 1.45; text-decoration: none !important; }
+.youtube-video-title:hover { color: var(--accent) !important; }
+.youtube-video-card iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
+@media (max-width: 900px) {
+  .youtube-video-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 680px) {
   .portfolio-selector {
     height: 205px;
@@ -844,6 +882,9 @@ body.portfolio-source *:not(.icon):not([data-emoji]) {
     height: 100%;
     object-fit: cover;
   }
+}
+@media (max-width: 420px) {
+  .youtube-video-grid { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
   .portfolio-selector, .portfolio-selector-art { transition-duration: .01ms !important; }

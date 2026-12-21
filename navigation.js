@@ -114,6 +114,7 @@
       pageMain.append(clonedArticle);
       title.textContent = pageTitle;
       content.replaceChildren(pageMain);
+      window.initYouTubeGalleries?.(pageMain);
       content.scrollTop = 0;
     } catch (error) {
       cache.delete(url.href);
